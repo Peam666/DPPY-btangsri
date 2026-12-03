@@ -186,10 +186,7 @@ def main():
             break
         else:
             print("Error: please choose a number from 1 to 7.")
-
-
-# Ctrl+C or Ctrl+D would normally crash the program with an error,
-# so we catch them and exit politely instead.
+            
 try:
     main()
 except (KeyboardInterrupt, EOFError):
