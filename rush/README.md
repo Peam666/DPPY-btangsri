@@ -19,10 +19,6 @@ Rules and validation
   show an error message, but not crash the program.
 
 How to run
-Python 3 is required. Nothing else needs to be installed.
-
-```
-python3 main.py
-```
+Only Python 3 is required.
 
 Choose an option by typing its number. Choose 7 to exit.
