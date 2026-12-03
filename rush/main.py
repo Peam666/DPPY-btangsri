@@ -1,15 +1,9 @@
-# Student Gradebook - Rush00
-# Keeps track of students and their scores for one class.
-# All data is kept in memory while the program is running.
-
-# A list of dictionaries. Each dictionary is one student, for example:
-# {"name": "Peam", "score": 85}
 students = []
 
 PASS_MARK = 50
 
 
-# ---------- Helper functions ----------
+# ---------- functions ----------
 
 def get_grade(score):
     """Turn a score (0-100) into a letter grade and return it."""
@@ -200,4 +194,5 @@ try:
     main()
 except (KeyboardInterrupt, EOFError):
     print()
-    print("Goodbye!")
+    print("Goodbye")
+    
