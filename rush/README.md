@@ -1,7 +1,7 @@
 Student Gradebook
 
 Purpose
-A command-line gradebook for one class. A teacher can record each student's score,
+- A command-line gradebook for one class. A teacher can record each student's score,
 change or remove it, and get a quick summary of how the class is doing.
 
 Main features
